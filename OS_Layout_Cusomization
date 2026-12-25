@@ -1,0 +1,18 @@
+sudo dnf install ranger tmux btop git
+Rpm -q ranger tmux btop git
+
+
+sudo dnf copr enable atim/starship
+sudo dnf install starship
+echo 'eval "$(starship init bash)"' >> ~/.bashr
+source ~/.bashrc
+
+
+tmux
+Ctrl + b, then "
+btop
+
+Ctrl + b, then %	
+Ranger
+
+
